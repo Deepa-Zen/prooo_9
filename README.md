@@ -1,7 +1,10 @@
 Redesign my existing Daily Brief email output using the reference image provided below.
 
-REFERENCE IMAGE:
-https://private-user-images.githubusercontent.com/215341028/746090190-4b19d312-3523-49e1-9713-d581583c2454.png
+OUTPUT IMAGE:
+
+<img width="775" height="697" alt="image" src="https://github.com/user-attachments/assets/b4c69a73-6c68-4a85-9447-918819d7f4e0" />
+
+
 
 IMPORTANT:
 First, carefully analyze the reference image. Understand its layout, structure, colors, typography, spacing, and section arrangement.
