@@ -5,7 +5,9 @@ Python script that emails a daily brief with the weather and top news. Runs on G
 
 
 
-output:<img width="767" height="727" alt="image" src="https://github.com/user-attachments/assets/4b19d312-3523-49e1-9713-d581583c2454" />
+output:
+
+<img width="767" height="727" alt="image" src="https://github.com/user-attachments/assets/4b19d312-3523-49e1-9713-d581583c2454" />
 
 Features
 Current weather and today's forecast (Open-Meteo)
